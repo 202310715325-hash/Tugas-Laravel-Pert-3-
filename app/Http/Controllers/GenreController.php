@@ -2,16 +2,15 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\Genre; // Jangan lupa import Model Genre
+use App\Models\Genre; 
 use Illuminate\Http\Request;
 
-class genreController extends Controller
+class GenreController extends Controller
 {
     public function index() {
-        $dataGenre = new Genre();
-        $genres = $dataGenre->getGenres();
+        // Ini akan memanggil fungsi di Model tadi
+        $genres = Genre::all(); 
+
         return view('genres', ['genres' => $genres]);
     }
 }
-
- 

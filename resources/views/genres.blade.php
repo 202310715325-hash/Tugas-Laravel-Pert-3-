@@ -7,12 +7,12 @@
 </head>
 <body>
     <h1>Ini adalah halaman genre buku</h1>
-    <p>selamat Datang di Genres</p>
+    <p>Selamat Datang di Genres</p>
     
-     @foreach ($genres as $item)
+    @foreach ($genres as $item)
     <ul>
-        <li>{{ $item['name'] }}</li>
-        <li>{{ $item['description'] }}</li>
+        <li><strong>Nama:</strong> {{ $item['name'] }}</li>
+        <li><strong>Deskripsi:</strong> {{ $item['description'] }}</li>
     </ul>
     @endforeach
 </body>
