@@ -10,6 +10,3 @@ Route::get('/', function () {
     return view('welcome');
 });
 
-Route::get('/books', [BookController::class, 'index']);
-Route::get('/genres',[genreController::class, 'index']);
-Route::get('/authors', [AuthorController::class, 'index']);

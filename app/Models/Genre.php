@@ -2,17 +2,13 @@
 
 namespace App\Models;
 
-// JANGAN pakai 'extends Model' supaya tidak error SQL
-class Genre
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Genre extends Model
 {
-    public static function all()
-    {
-        return [
-            ['id' => 1, 'name' => 'Fiksi', 'description' => 'Buku yang berisi cerita rekaan atau khayalan.'],
-            ['id' => 2, 'name' => 'Self Improvement', 'description' => 'Buku yang membantu pengembangan diri.'],
-            ['id' => 3, 'name' => 'Manga', 'description' => 'Komik yang berasal dari Jepang.'],
-            ['id' => 4, 'name' => 'Horor', 'description' => 'Cerita yang memicu rasa takut.'],
-            ['id' => 5, 'name' => 'Sejarah', 'description' => 'Buku yang membahas peristiwa masa lalu.']
-        ];
-    }
+    use HasFactory;
+
+    // Tambahkan 'description' ke dalam array fillable
+    protected $fillable = ['name', 'description']; 
 }
